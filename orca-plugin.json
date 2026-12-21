@@ -2,16 +2,16 @@
   "manifestVersion": 2,
   "id": "antigravity-themes",
   "name": "Antigravity Themes",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "execution": "data",
-  "description": "Antigravity Default Light and Default Dark color themes for Orca, with matching syntax highlighting, terminal palettes, and bundled Google Sans & Google Sans Code fonts.",
+  "description": "Unofficial Antigravity-inspired Light and Dark color themes for Orca, with matching syntax highlighting, terminal palettes, and bundled OFL Google Sans & Google Sans Code fonts. Not affiliated with Google.",
   "author": {
     "name": "afterthougt",
     "url": "https://github.com/afterthougt"
   },
   "repository": "https://github.com/afterthougt/orca-antigravity-themes",
   "homepage": "https://github.com/afterthougt/orca-antigravity-themes",
-  "license": "MIT",
+  "license": "MIT AND OFL-1.1",
   "icon": "assets/icon.png",
   "cover": {
     "path": "assets/cover.png",

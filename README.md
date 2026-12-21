@@ -1,6 +1,8 @@
 # Antigravity Themes for Orca
 
-Clean, high-contrast **Antigravity Light** and **Antigravity Dark** themes for [Orca](https://onorca.dev), faithfully adapted from Antigravity's default Appearance palette—complete with chat surfaces, sidebar elevation, syntax highlighting, matching terminal palettes, and bundled **Google Sans** & **Google Sans Code** fonts.
+Unofficial, high-contrast **Antigravity Light** and **Antigravity Dark** themes for [Orca](https://onorca.dev), inspired by Antigravity's default Appearance palette—complete with chat surfaces, sidebar elevation, syntax highlighting, matching terminal palettes, and bundled **Google Sans** & **Google Sans Code** fonts.
+
+> **Disclaimer:** This is an unofficial community theme plugin and is not affiliated with, endorsed by, or sponsored by Google. "Google" and "Antigravity" are trademarks of Google LLC.
 
 ## Included Themes
 
