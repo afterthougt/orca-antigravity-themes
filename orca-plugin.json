@@ -1,0 +1,50 @@
+{
+  "manifestVersion": 2,
+  "id": "antigravity-themes",
+  "name": "Antigravity Themes",
+  "version": "1.0.0",
+  "execution": "data",
+  "description": "Antigravity Default Light and Default Dark color themes for Orca, with matching syntax highlighting and terminal palettes.",
+  "author": {
+    "name": "afterthougt",
+    "url": "https://github.com/afterthougt"
+  },
+  "repository": "https://github.com/afterthougt/orca-antigravity-themes",
+  "homepage": "https://github.com/afterthougt/orca-antigravity-themes",
+  "license": "MIT",
+  "icon": "assets/icon.png",
+  "cover": {
+    "path": "assets/cover.png",
+    "alt": "Side-by-side preview of Antigravity Dark and Antigravity Light themes for Orca"
+  },
+  "engines": {
+    "orca": ">=1.4.246"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "id": "antigravity-dark",
+        "title": "Antigravity Dark",
+        "path": "themes/antigravity-dark.json"
+      },
+      {
+        "id": "antigravity-light",
+        "title": "Antigravity Light",
+        "path": "themes/antigravity-light.json"
+      }
+    ],
+    "terminalThemes": [
+      {
+        "id": "antigravity-dark",
+        "title": "Antigravity Dark",
+        "path": "terminal/antigravity-dark.json"
+      },
+      {
+        "id": "antigravity-light",
+        "title": "Antigravity Light",
+        "path": "terminal/antigravity-light.json"
+      }
+    ]
+  },
+  "capabilities": []
+}
