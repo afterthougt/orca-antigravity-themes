@@ -4,7 +4,7 @@
   "name": "Antigravity Themes",
   "version": "1.0.0",
   "execution": "data",
-  "description": "Antigravity Default Light and Default Dark color themes for Orca, with matching syntax highlighting and terminal palettes.",
+  "description": "Antigravity Default Light and Default Dark color themes for Orca, with matching syntax highlighting, terminal palettes, and bundled Google Sans & Google Sans Code fonts.",
   "author": {
     "name": "afterthougt",
     "url": "https://github.com/afterthougt"
@@ -18,7 +18,7 @@
     "alt": "Side-by-side preview of Antigravity Dark and Antigravity Light themes for Orca"
   },
   "engines": {
-    "orca": ">=1.4.246"
+    "orca": ">=1.4.253"
   },
   "contributes": {
     "themes": [
@@ -43,6 +43,38 @@
         "id": "antigravity-light",
         "title": "Antigravity Light",
         "path": "terminal/antigravity-light.json"
+      }
+    ],
+    "fonts": [
+      {
+        "family": "Google Sans",
+        "faces": [
+          {
+            "path": "fonts/GoogleSans-Variable.woff2",
+            "weight": "400 700",
+            "style": "normal"
+          },
+          {
+            "path": "fonts/GoogleSans-Italic-Variable.woff2",
+            "weight": "400 700",
+            "style": "italic"
+          }
+        ]
+      },
+      {
+        "family": "Google Sans Code",
+        "faces": [
+          {
+            "path": "fonts/GoogleSansCode-Variable.woff2",
+            "weight": "400 700",
+            "style": "normal"
+          },
+          {
+            "path": "fonts/GoogleSansCode-Italic-Variable.woff2",
+            "weight": "400 700",
+            "style": "italic"
+          }
+        ]
       }
     ]
   },

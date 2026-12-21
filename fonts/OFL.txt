@@ -1,0 +1,7 @@
+This plugin bundles the Google Sans and Google Sans Code fonts from Google Fonts,
+which are licensed under the SIL Open Font License, Version 1.1 (OFL-1.1).
+
+Copyright 2025 The Google Sans Project Authors (https://github.com/googlefonts/googlesans)
+Copyright 2025 The Google Sans Code Project Authors (https://github.com/googlefonts/googlesans-code)
+
+Full license text: https://openfontlicense.org/open-font-license-official-text/
